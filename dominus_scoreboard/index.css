@@ -45,7 +45,11 @@ body {
   --red-transparent: rgba(254, 54, 54, 0.5);
   --blue: rgb(46, 137, 255);
   --blue-transparent: rgb(46, 137, 255, 0.5);
-
+  --pink-red: rgb(252, 111, 111);
+  --pink-red-transparent: rgba(252, 111, 111, 0.5);
+  --red-dominus: rgb(253, 20, 20);
+  --red-dominus-transparent: rgba(253, 20, 20, 0.5);
+  
   font-family: var(--dirt);
   font-weight: normal;
   opacity: 0;
@@ -87,11 +91,11 @@ body {
   box-sizing: border-box;
   border-radius: var(--border-radius);
   align-items: center;
-  background-color: rgba(0, 0, 0, 0.4);
-  background-image: url('images/Wood-Texture.webp');
+  background-color: rgba(0, 0, 0, 0.6);
+  background-image: url('images/Wood.webp');
   background-blend-mode: multiply;
   background-repeat: repeat;
-  background-size: 400px;
+  background-size: cover;
   background-position-x: center;
   background-position-y: center;
   box-shadow: 
@@ -276,9 +280,26 @@ body {
 }
 
 .info.bottom {
-
   position: absolute;
-  color: var(--text-color);
+  overflow: hidden;
+  display: flex;
+  box-sizing: border-box;
+  border-radius: var(--border-radius);
+  align-items: center;
+  border: solid 2px black;
+  justify-content: center;
+  flex-direction: column;
+  width: 280px;
+  height: 64px;
+  font-size: 20px;
+  padding: 4px 16px;
+}
+
+.yellow_sign {
+  background-image: url('images/sign.webp');
+  background-size: cover;
+  position: absolute;
+  color: black;
   overflow: hidden;
   display: flex;
   box-sizing: border-box;
@@ -290,12 +311,10 @@ body {
   left: 42px;
   display: flex;
   justify-content: center;
-  height: unset;
-  flex-direction: column;
-  width: 280px;
-  height: 64px;
+  align-items: center;
+  width: 290px;
+  height: 74px;
   font-size: 20px;
-  padding: 4px 16px;
 }
 
 .phase {
@@ -399,8 +418,7 @@ body {
   color: var(--p1-score-color);
   background: linear-gradient(
     200deg,
-    var(--red-transparent) -190%, 
-    var(--p1-c-transparent)
+    var(--red-dominus-transparent)
   );
   margin-right: -6px;
   margin-left: 6px;
@@ -409,9 +427,8 @@ body {
 .p2 .score {
   color: var(--p2-score-color);
   background: linear-gradient(
-    160deg,
-    var(--blue-transparent) -190%, 
-    var(--p2-c-transparent)
+    200deg,
+    var(--red-dominus-transparent)
   );
   margin-left: -6px;
   margin-right: 6px;
@@ -423,14 +440,14 @@ body {
 
 .p1 .sponsor {
   /* color: var(--p1-sponsor-color); */
-  background: linear-gradient(2deg, var(--red), var(--p1-c));
+  background: linear-gradient(2deg, var(--red-dominus));
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .p2 .sponsor {
   color: var(--p2-sponsor-color);
-  background: linear-gradient(-2deg, var(--blue), var(--p2-c));
+  background: linear-gradient(-2deg, var(--red-dominus));
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -450,15 +467,13 @@ body {
 .p1 .losers {
   background: linear-gradient(
     200deg,
-    var(--red-transparent) -190%, 
-    var(--p1-c-transparent)
+    var(--red-dominus-transparent)
   );
 }
 
 .p2 .losers {
   background: linear-gradient(
     160deg,
-    var(--blue-transparent) -190%, 
-    var(--p2-c-transparent)
+    var(--red-dominus-transparent)
   );
 }
