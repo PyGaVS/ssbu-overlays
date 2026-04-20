@@ -416,20 +416,14 @@ body {
 
 .p1 .score {
   color: var(--p1-score-color);
-  background: linear-gradient(
-    200deg,
-    var(--red-dominus-transparent)
-  );
+  background: var(--red-dominus-transparent);
   margin-right: -6px;
   margin-left: 6px;
 }
 
 .p2 .score {
   color: var(--p2-score-color);
-  background: linear-gradient(
-    200deg,
-    var(--red-dominus-transparent)
-  );
+  background: var(--red-dominus-transparent);
   margin-left: -6px;
   margin-right: 6px;
 }
@@ -439,17 +433,11 @@ body {
 }
 
 .p1 .sponsor {
-  /* color: var(--p1-sponsor-color); */
-  background: linear-gradient(2deg, var(--red-dominus));
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--red-dominus);
 }
 
 .p2 .sponsor {
-  color: var(--p2-sponsor-color);
-  background: linear-gradient(-2deg, var(--red-dominus));
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--red-dominus);
 }
 
 .losers {
@@ -465,15 +453,9 @@ body {
 }
 
 .p1 .losers {
-  background: linear-gradient(
-    200deg,
-    var(--red-dominus-transparent)
-  );
+  background: var(--red-dominus-transparent);
 }
 
 .p2 .losers {
-  background: linear-gradient(
-    160deg,
-    var(--red-dominus-transparent)
-  );
+  background: var(--red-dominus-transparent);
 }
